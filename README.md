@@ -29,6 +29,7 @@ No app is right every time. Treat a suggestion as a starting point and check it 
 - [Merlin Bird ID](https://merlin.allaboutbirds.org/) - The Cornell Lab of Ornithology's app, with photo ID, sound ID and a step-by-step ID wizard.
 - [Picture Bird](https://picturebirdai.com/) - Bird identifier by photo and sound with an online bird encyclopedia.
 - [Seek by iNaturalist](https://www.inaturalist.org/pages/seek_app) - Point-the-camera identification for wildlife, designed to work without an account.
+- [The Audio Stuff Audio Spectrogram](https://theaudiostuff.com/tools/audio-spectrogram/) - Draws a sound recording as a spectrogram in the browser, for comparing a call by eye with a reference recording. It does not name the species.
 
 ## Field guides and logging
 
